@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-30T02:06:44.091Z",
-  "updatedDate": "2026-12-30",
+  "updatedAt": "2026-12-31T01:52:20.479Z",
+  "updatedDate": "2026-12-31",
   "source": "Yahoo Finance v8 Chart (range=5y, interval=1mo)",
   "instrumentCount": 35,
   "quotes": {
     "vwce": {
       "ticker": "VWCE.DE",
-      "currentPrice": 172.16,
-      "previousClose": 172.16,
+      "currentPrice": 173.14,
+      "previousClose": 173.14,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "EUR",
       "exchangeName": "XETRA",
-      "lastUpdated": "2026-12-29T16:36:00.000Z",
+      "lastUpdated": "2026-12-30T13:05:57.000Z",
       "history5Y": [
         {
           "date": "2021-12-31",
@@ -312,24 +312,24 @@
         {
           "date": "2026-11-30",
           "timestamp": 1796079600000,
-          "close": 170.36
+          "close": 172.16
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 172.16
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 173.14
         }
       ]
     },
     "vgwl": {
       "ticker": "VGWL.DE",
-      "currentPrice": 165.8,
-      "previousClose": 165.8,
+      "currentPrice": 166.64,
+      "previousClose": 166.64,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "EUR",
       "exchangeName": "XETRA",
-      "lastUpdated": "2026-12-29T16:35:53.000Z",
+      "lastUpdated": "2026-12-30T13:06:12.000Z",
       "history5Y": [
         {
           "date": "2021-12-31",
@@ -344,7 +344,7 @@
         {
           "date": "2022-02-28",
           "timestamp": 1646089200000,
-          "close": 97.9565
+          "close": 97.9564
         },
         {
           "date": "2022-03-31",
@@ -434,7 +434,7 @@
         {
           "date": "2023-08-31",
           "timestamp": 1693519200000,
-          "close": 97.2976
+          "close": 97.2977
         },
         {
           "date": "2023-09-30",
@@ -594,7 +594,7 @@
         {
           "date": "2026-04-30",
           "timestamp": 1777586400000,
-          "close": 156.9927
+          "close": 156.9926
         },
         {
           "date": "2026-05-31",
@@ -629,24 +629,24 @@
         {
           "date": "2026-11-30",
           "timestamp": 1796079600000,
-          "close": 163.96
+          "close": 165.8
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 165.8
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 166.64
         }
       ]
     },
     "iwda": {
       "ticker": "EUNL.DE",
-      "currentPrice": 132.66,
-      "previousClose": 132.66,
+      "currentPrice": 133.38,
+      "previousClose": 133.38,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "EUR",
       "exchangeName": "XETRA",
-      "lastUpdated": "2026-12-29T16:35:51.000Z",
+      "lastUpdated": "2026-12-30T13:06:01.000Z",
       "history5Y": [
         {
           "date": "2021-12-31",
@@ -946,24 +946,24 @@
         {
           "date": "2026-11-30",
           "timestamp": 1796079600000,
-          "close": 131.24
+          "close": 132.66
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 132.66
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 133.385
         }
       ]
     },
     "iqqw": {
       "ticker": "IQQW.DE",
-      "currentPrice": 94.7,
-      "previousClose": 94.7,
+      "currentPrice": 95.21,
+      "previousClose": 95.21,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "EUR",
       "exchangeName": "XETRA",
-      "lastUpdated": "2026-12-29T16:36:03.000Z",
+      "lastUpdated": "2026-12-30T13:05:54.000Z",
       "history5Y": [
         {
           "date": "2021-12-31",
@@ -1263,24 +1263,24 @@
         {
           "date": "2026-11-30",
           "timestamp": 1796079600000,
-          "close": 93.7
+          "close": 94.702
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 94.702
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 95.206
         }
       ]
     },
     "is3n": {
       "ticker": "IS3N.DE",
-      "currentPrice": 44.66,
-      "previousClose": 44.66,
+      "currentPrice": 44.96,
+      "previousClose": 44.96,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "EUR",
       "exchangeName": "XETRA",
-      "lastUpdated": "2026-12-29T16:35:52.000Z",
+      "lastUpdated": "2026-12-30T13:06:11.000Z",
       "history5Y": [
         {
           "date": "2021-12-31",
@@ -1580,24 +1580,24 @@
         {
           "date": "2026-11-30",
           "timestamp": 1796079600000,
-          "close": 44.179
+          "close": 44.657
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 44.657
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 44.961
         }
       ]
     },
     "sxr8": {
       "ticker": "SXR8.DE",
-      "currentPrice": 751.32,
-      "previousClose": 751.32,
+      "currentPrice": 755.94,
+      "previousClose": 755.94,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "EUR",
       "exchangeName": "XETRA",
-      "lastUpdated": "2026-12-29T16:35:58.000Z",
+      "lastUpdated": "2026-12-30T13:06:01.000Z",
       "history5Y": [
         {
           "date": "2021-12-31",
@@ -1897,24 +1897,24 @@
         {
           "date": "2026-11-30",
           "timestamp": 1796079600000,
-          "close": 742.7
+          "close": 751.32
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 751.32
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 755.94
         }
       ]
     },
     "vusa": {
       "ticker": "VUSA.DE",
-      "currentPrice": 131.57,
-      "previousClose": 131.57,
+      "currentPrice": 132.36,
+      "previousClose": 132.36,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "EUR",
       "exchangeName": "XETRA",
-      "lastUpdated": "2026-12-29T16:35:45.000Z",
+      "lastUpdated": "2026-12-30T13:06:01.000Z",
       "history5Y": [
         {
           "date": "2021-12-31",
@@ -1954,7 +1954,7 @@
         {
           "date": "2022-07-31",
           "timestamp": 1659304800000,
-          "close": 71.3822
+          "close": 71.3823
         },
         {
           "date": "2022-08-31",
@@ -1979,7 +1979,7 @@
         {
           "date": "2022-12-31",
           "timestamp": 1672527600000,
-          "close": 67.5109
+          "close": 67.511
         },
         {
           "date": "2023-01-31",
@@ -1999,7 +1999,7 @@
         {
           "date": "2023-04-30",
           "timestamp": 1682892000000,
-          "close": 71.2483
+          "close": 71.2484
         },
         {
           "date": "2023-05-31",
@@ -2014,7 +2014,7 @@
         {
           "date": "2023-07-31",
           "timestamp": 1690840800000,
-          "close": 76.2311
+          "close": 76.2312
         },
         {
           "date": "2023-08-31",
@@ -2214,24 +2214,24 @@
         {
           "date": "2026-11-30",
           "timestamp": 1796079600000,
-          "close": 130.09
+          "close": 131.575
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 131.575
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 132.36
         }
       ]
     },
     "eqqb": {
       "ticker": "EQQB.DE",
-      "currentPrice": 448.45,
-      "previousClose": 448.45,
+      "currentPrice": 451.35,
+      "previousClose": 451.35,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "EUR",
       "exchangeName": "XETRA",
-      "lastUpdated": "2026-12-29T16:35:58.000Z",
+      "lastUpdated": "2026-12-30T13:05:45.000Z",
       "history5Y": [
         {
           "date": "2022-02-28",
@@ -2521,24 +2521,24 @@
         {
           "date": "2026-11-30",
           "timestamp": 1796079600000,
-          "close": 444.1
+          "close": 448.45
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 448.45
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 451.35
         }
       ]
     },
     "eqqq": {
       "ticker": "EQQQ.DE",
-      "currentPrice": 639.4,
-      "previousClose": 639.4,
+      "currentPrice": 643.2,
+      "previousClose": 643.2,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "EUR",
       "exchangeName": "XETRA",
-      "lastUpdated": "2026-12-29T16:36:09.000Z",
+      "lastUpdated": "2026-12-30T13:06:00.000Z",
       "history5Y": [
         {
           "date": "2021-12-31",
@@ -2548,7 +2548,7 @@
         {
           "date": "2022-01-31",
           "timestamp": 1643670000000,
-          "close": 305.0748
+          "close": 305.0749
         },
         {
           "date": "2022-02-28",
@@ -2568,17 +2568,17 @@
         {
           "date": "2022-05-31",
           "timestamp": 1654034400000,
-          "close": 264.6079
+          "close": 264.608
         },
         {
           "date": "2022-06-30",
           "timestamp": 1656626400000,
-          "close": 301.7003
+          "close": 301.7002
         },
         {
           "date": "2022-07-31",
           "timestamp": 1659304800000,
-          "close": 295.166
+          "close": 295.1662
         },
         {
           "date": "2022-08-31",
@@ -2618,7 +2618,7 @@
         {
           "date": "2023-03-31",
           "timestamp": 1680300000000,
-          "close": 287.5538
+          "close": 287.5539
         },
         {
           "date": "2023-04-30",
@@ -2638,7 +2638,7 @@
         {
           "date": "2023-07-31",
           "timestamp": 1690840800000,
-          "close": 346.3129
+          "close": 346.313
         },
         {
           "date": "2023-08-31",
@@ -2663,7 +2663,7 @@
         {
           "date": "2023-12-31",
           "timestamp": 1704063600000,
-          "close": 384.3587
+          "close": 384.3588
         },
         {
           "date": "2024-01-31",
@@ -2703,17 +2703,17 @@
         {
           "date": "2024-08-31",
           "timestamp": 1725141600000,
-          "close": 435.374
+          "close": 435.3739
         },
         {
           "date": "2024-09-30",
           "timestamp": 1727733600000,
-          "close": 446.1975
+          "close": 446.1974
         },
         {
           "date": "2024-10-31",
           "timestamp": 1730415600000,
-          "close": 481.5477
+          "close": 481.5478
         },
         {
           "date": "2024-11-30",
@@ -2733,12 +2733,12 @@
         {
           "date": "2025-02-28",
           "timestamp": 1740783600000,
-          "close": 428.3969
+          "close": 428.3968
         },
         {
           "date": "2025-03-31",
           "timestamp": 1743458400000,
-          "close": 414.8183
+          "close": 414.8182
         },
         {
           "date": "2025-04-30",
@@ -2758,7 +2758,7 @@
         {
           "date": "2025-07-31",
           "timestamp": 1753999200000,
-          "close": 487.2426
+          "close": 487.2427
         },
         {
           "date": "2025-08-31",
@@ -2778,17 +2778,17 @@
         {
           "date": "2025-11-30",
           "timestamp": 1764543600000,
-          "close": 529.0428
+          "close": 529.0429
         },
         {
           "date": "2025-12-31",
           "timestamp": 1767222000000,
-          "close": 527.3479
+          "close": 527.348
         },
         {
           "date": "2026-01-31",
           "timestamp": 1769900400000,
-          "close": 514.4858
+          "close": 514.4857
         },
         {
           "date": "2026-02-28",
@@ -2808,7 +2808,7 @@
         {
           "date": "2026-05-31",
           "timestamp": 1780264800000,
-          "close": 643.8306
+          "close": 643.8307
         },
         {
           "date": "2026-06-30",
@@ -2838,24 +2838,24 @@
         {
           "date": "2026-11-30",
           "timestamp": 1796079600000,
-          "close": 633.4
+          "close": 639.4
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 639.4
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 643.2
         }
       ]
     },
     "qdve": {
       "ticker": "QDVE.DE",
-      "currentPrice": 43.08,
-      "previousClose": 43.08,
+      "currentPrice": 43.44,
+      "previousClose": 43.44,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "EUR",
       "exchangeName": "XETRA",
-      "lastUpdated": "2026-12-29T16:36:00.000Z",
+      "lastUpdated": "2026-12-30T13:06:11.000Z",
       "history5Y": [
         {
           "date": "2021-12-31",
@@ -3155,24 +3155,24 @@
         {
           "date": "2026-11-30",
           "timestamp": 1796079600000,
-          "close": 42.465
+          "close": 43.08
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 43.08
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 43.435
         }
       ]
     },
     "eunk": {
       "ticker": "EUNK.DE",
-      "currentPrice": 108.04,
-      "previousClose": 108.04,
+      "currentPrice": 108.26,
+      "previousClose": 108.26,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "EUR",
       "exchangeName": "XETRA",
-      "lastUpdated": "2026-12-29T16:35:49.000Z",
+      "lastUpdated": "2026-12-30T13:06:01.000Z",
       "history5Y": [
         {
           "date": "2021-12-31",
@@ -3472,24 +3472,24 @@
         {
           "date": "2026-11-30",
           "timestamp": 1796079600000,
-          "close": 107.38
+          "close": 108.04
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 108.04
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 108.26
         }
       ]
     },
     "meud": {
       "ticker": "MEUD.PA",
-      "currentPrice": 327.75,
-      "previousClose": 327.75,
+      "currentPrice": 328.35,
+      "previousClose": 328.35,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "EUR",
       "exchangeName": "Paris",
-      "lastUpdated": "2026-12-29T16:35:27.000Z",
+      "lastUpdated": "2026-12-30T16:35:00.000Z",
       "history5Y": [
         {
           "date": "2024-02-29",
@@ -3659,24 +3659,24 @@
         {
           "date": "2026-11-30",
           "timestamp": 1796079600000,
-          "close": 326.7
+          "close": 327.75
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 327.75
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 328.35
         }
       ]
     },
     "exsa": {
       "ticker": "EXSA.DE",
-      "currentPrice": 65.56,
-      "previousClose": 65.56,
+      "currentPrice": 65.55,
+      "previousClose": 65.55,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "EUR",
       "exchangeName": "XETRA",
-      "lastUpdated": "2026-12-29T16:35:56.000Z",
+      "lastUpdated": "2026-12-30T13:05:59.000Z",
       "history5Y": [
         {
           "date": "2021-12-31",
@@ -3756,7 +3756,7 @@
         {
           "date": "2023-03-31",
           "timestamp": 1680300000000,
-          "close": 41.8727
+          "close": 41.8728
         },
         {
           "date": "2023-04-30",
@@ -3921,7 +3921,7 @@
         {
           "date": "2025-12-31",
           "timestamp": 1767222000000,
-          "close": 58.988
+          "close": 58.9881
         },
         {
           "date": "2026-01-31",
@@ -3976,24 +3976,24 @@
         {
           "date": "2026-11-30",
           "timestamp": 1796079600000,
-          "close": 65.1
+          "close": 65.56
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 65.56
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 65.55
         }
       ]
     },
     "xeon": {
       "ticker": "XEON.DE",
-      "currentPrice": 151.3,
-      "previousClose": 151.3,
+      "currentPrice": 151.32,
+      "previousClose": 151.32,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "EUR",
       "exchangeName": "XETRA",
-      "lastUpdated": "2026-12-29T16:36:12.000Z",
+      "lastUpdated": "2026-12-30T13:05:45.000Z",
       "history5Y": [
         {
           "date": "2021-12-31",
@@ -4293,24 +4293,24 @@
         {
           "date": "2026-11-30",
           "timestamp": 1796079600000,
-          "close": 151.251
+          "close": 151.3
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 151.3
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 151.323
         }
       ]
     },
     "euna": {
       "ticker": "EUNA.DE",
-      "currentPrice": 4.89,
-      "previousClose": 4.89,
+      "currentPrice": 4.88,
+      "previousClose": 4.88,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "EUR",
       "exchangeName": "XETRA",
-      "lastUpdated": "2026-12-29T16:35:54.000Z",
+      "lastUpdated": "2026-12-30T13:06:12.000Z",
       "history5Y": [
         {
           "date": "2021-12-31",
@@ -4610,24 +4610,24 @@
         {
           "date": "2026-11-30",
           "timestamp": 1796079600000,
-          "close": 4.8929
+          "close": 4.8893
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 4.8893
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 4.8849
         }
       ]
     },
     "nvda": {
       "ticker": "NVDA",
-      "currentPrice": 140.11,
-      "previousClose": 140.11,
+      "currentPrice": 136.67,
+      "previousClose": 136.67,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "USD",
       "exchangeName": "NasdaqGS",
-      "lastUpdated": "2026-12-29T21:00:00.000Z",
+      "lastUpdated": "2026-12-30T21:00:00.000Z",
       "history5Y": [
         {
           "date": "2022-01-01",
@@ -4797,7 +4797,7 @@
         {
           "date": "2024-10-01",
           "timestamp": 1727755200000,
-          "close": 132.1934
+          "close": 132.1935
         },
         {
           "date": "2024-11-01",
@@ -4925,26 +4925,26 @@
           "close": 152.3066
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 140.11
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 136.67
         }
       ]
     },
     "aapl": {
       "ticker": "AAPL",
-      "currentPrice": 343.4,
-      "previousClose": 343.4,
+      "currentPrice": 339.98,
+      "previousClose": 339.98,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "USD",
       "exchangeName": "NasdaqGS",
-      "lastUpdated": "2026-12-29T21:00:01.000Z",
+      "lastUpdated": "2026-12-30T21:00:01.000Z",
       "history5Y": [
         {
           "date": "2022-01-01",
           "timestamp": 1641013200000,
-          "close": 170.5946
+          "close": 170.5945
         },
         {
           "date": "2022-02-01",
@@ -5004,7 +5004,7 @@
         {
           "date": "2023-01-01",
           "timestamp": 1672549200000,
-          "close": 141.652
+          "close": 141.6521
         },
         {
           "date": "2023-02-01",
@@ -5014,7 +5014,7 @@
         {
           "date": "2023-03-01",
           "timestamp": 1677646800000,
-          "close": 162.1325
+          "close": 162.1324
         },
         {
           "date": "2023-04-01",
@@ -5104,7 +5104,7 @@
         {
           "date": "2024-09-01",
           "timestamp": 1725163200000,
-          "close": 230.8917
+          "close": 230.8916
         },
         {
           "date": "2024-10-01",
@@ -5194,7 +5194,7 @@
         {
           "date": "2026-03-01",
           "timestamp": 1772341200000,
-          "close": 253.1456
+          "close": 253.1455
         },
         {
           "date": "2026-04-01",
@@ -5237,26 +5237,26 @@
           "close": 354
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 343.4
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 339.98
         }
       ]
     },
     "msft": {
       "ticker": "MSFT",
-      "currentPrice": 461.84,
-      "previousClose": 461.84,
+      "currentPrice": 462.17,
+      "previousClose": 462.17,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "USD",
       "exchangeName": "NasdaqGS",
-      "lastUpdated": "2026-12-29T21:00:01.000Z",
+      "lastUpdated": "2026-12-30T21:00:01.000Z",
       "history5Y": [
         {
           "date": "2022-01-01",
           "timestamp": 1641013200000,
-          "close": 298.4255
+          "close": 298.4256
         },
         {
           "date": "2022-02-01",
@@ -5266,17 +5266,17 @@
         {
           "date": "2022-03-01",
           "timestamp": 1646110800000,
-          "close": 296.4751
+          "close": 296.475
         },
         {
           "date": "2022-04-01",
           "timestamp": 1648785600000,
-          "close": 266.8669
+          "close": 266.867
         },
         {
           "date": "2022-05-01",
           "timestamp": 1651377600000,
-          "close": 262.0428
+          "close": 262.0427
         },
         {
           "date": "2022-06-01",
@@ -5311,7 +5311,7 @@
         {
           "date": "2022-12-01",
           "timestamp": 1669870800000,
-          "close": 232.2947
+          "close": 232.2948
         },
         {
           "date": "2023-01-01",
@@ -5331,7 +5331,7 @@
         {
           "date": "2023-04-01",
           "timestamp": 1680321600000,
-          "close": 298.3639
+          "close": 298.364
         },
         {
           "date": "2023-05-01",
@@ -5341,7 +5341,7 @@
         {
           "date": "2023-06-01",
           "timestamp": 1685592000000,
-          "close": 331.4033
+          "close": 331.4034
         },
         {
           "date": "2023-07-01",
@@ -5371,7 +5371,7 @@
         {
           "date": "2023-12-01",
           "timestamp": 1701406800000,
-          "close": 367.4701
+          "close": 367.4699
         },
         {
           "date": "2024-01-01",
@@ -5401,7 +5401,7 @@
         {
           "date": "2024-06-01",
           "timestamp": 1717214400000,
-          "close": 438.361
+          "close": 438.3609
         },
         {
           "date": "2024-07-01",
@@ -5466,7 +5466,7 @@
         {
           "date": "2025-07-01",
           "timestamp": 1751342400000,
-          "close": 527.2593
+          "close": 527.2594
         },
         {
           "date": "2025-08-01",
@@ -5476,12 +5476,12 @@
         {
           "date": "2025-09-01",
           "timestamp": 1756699200000,
-          "close": 512.7328
+          "close": 512.7327
         },
         {
           "date": "2025-10-01",
           "timestamp": 1759291200000,
-          "close": 512.5942
+          "close": 512.5941
         },
         {
           "date": "2025-11-01",
@@ -5521,7 +5521,7 @@
         {
           "date": "2026-06-01",
           "timestamp": 1780286400000,
-          "close": 371.6012
+          "close": 371.6013
         },
         {
           "date": "2026-07-01",
@@ -5549,21 +5549,21 @@
           "close": 487.2
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 461.84
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 462.17
         }
       ]
     },
     "googl": {
       "ticker": "GOOGL",
-      "currentPrice": 285.55,
-      "previousClose": 285.55,
+      "currentPrice": 282.05,
+      "previousClose": 282.05,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "USD",
       "exchangeName": "NasdaqGS",
-      "lastUpdated": "2026-12-29T21:00:01.000Z",
+      "lastUpdated": "2026-12-30T21:00:01.000Z",
       "history5Y": [
         {
           "date": "2022-01-01",
@@ -5598,7 +5598,7 @@
         {
           "date": "2022-07-01",
           "timestamp": 1656648000000,
-          "close": 115.1348
+          "close": 115.1347
         },
         {
           "date": "2022-08-01",
@@ -5618,7 +5618,7 @@
         {
           "date": "2022-11-01",
           "timestamp": 1667275200000,
-          "close": 99.9609
+          "close": 99.961
         },
         {
           "date": "2022-12-01",
@@ -5628,7 +5628,7 @@
         {
           "date": "2023-01-01",
           "timestamp": 1672549200000,
-          "close": 97.8329
+          "close": 97.8328
         },
         {
           "date": "2023-02-01",
@@ -5688,7 +5688,7 @@
         {
           "date": "2024-01-01",
           "timestamp": 1704085200000,
-          "close": 138.6725
+          "close": 138.6724
         },
         {
           "date": "2024-02-01",
@@ -5718,7 +5718,7 @@
         {
           "date": "2024-07-01",
           "timestamp": 1719806400000,
-          "close": 169.9869
+          "close": 169.987
         },
         {
           "date": "2024-08-01",
@@ -5743,7 +5743,7 @@
         {
           "date": "2024-12-01",
           "timestamp": 1733029200000,
-          "close": 188.0503
+          "close": 188.0504
         },
         {
           "date": "2025-01-01",
@@ -5768,7 +5768,7 @@
         {
           "date": "2025-05-01",
           "timestamp": 1746072000000,
-          "close": 170.8027
+          "close": 170.8028
         },
         {
           "date": "2025-06-01",
@@ -5828,7 +5828,7 @@
         {
           "date": "2026-05-01",
           "timestamp": 1777608000000,
-          "close": 379.5759
+          "close": 379.576
         },
         {
           "date": "2026-06-01",
@@ -5861,31 +5861,31 @@
           "close": 294.9325
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 285.55
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 282.05
         }
       ]
     },
     "meta": {
       "ticker": "META",
-      "currentPrice": 722.07,
-      "previousClose": 722.07,
+      "currentPrice": 705.19,
+      "previousClose": 705.19,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "USD",
       "exchangeName": "NasdaqGS",
-      "lastUpdated": "2026-12-29T21:00:01.000Z",
+      "lastUpdated": "2026-12-30T21:00:01.000Z",
       "history5Y": [
         {
           "date": "2022-01-01",
           "timestamp": 1641013200000,
-          "close": 310.0511
+          "close": 310.0512
         },
         {
           "date": "2022-02-01",
           "timestamp": 1643691600000,
-          "close": 208.8683
+          "close": 208.8684
         },
         {
           "date": "2022-03-01",
@@ -5900,7 +5900,7 @@
         {
           "date": "2022-05-01",
           "timestamp": 1651377600000,
-          "close": 191.6564
+          "close": 191.6565
         },
         {
           "date": "2022-06-01",
@@ -5930,7 +5930,7 @@
         {
           "date": "2022-11-01",
           "timestamp": 1667275200000,
-          "close": 116.8902
+          "close": 116.8903
         },
         {
           "date": "2022-12-01",
@@ -5960,7 +5960,7 @@
         {
           "date": "2023-05-01",
           "timestamp": 1682913600000,
-          "close": 262.0084
+          "close": 262.0083
         },
         {
           "date": "2023-06-01",
@@ -5985,7 +5985,7 @@
         {
           "date": "2023-10-01",
           "timestamp": 1696132800000,
-          "close": 298.1839
+          "close": 298.184
         },
         {
           "date": "2023-11-01",
@@ -6000,7 +6000,7 @@
         {
           "date": "2024-01-01",
           "timestamp": 1704085200000,
-          "close": 386.1436
+          "close": 386.1437
         },
         {
           "date": "2024-02-01",
@@ -6010,7 +6010,7 @@
         {
           "date": "2024-03-01",
           "timestamp": 1709269200000,
-          "close": 481.116
+          "close": 481.1159
         },
         {
           "date": "2024-04-01",
@@ -6035,12 +6035,12 @@
         {
           "date": "2024-08-01",
           "timestamp": 1722484800000,
-          "close": 517.0303
+          "close": 517.0304
         },
         {
           "date": "2024-09-01",
           "timestamp": 1725163200000,
-          "close": 568.282
+          "close": 568.2822
         },
         {
           "date": "2024-10-01",
@@ -6060,7 +6060,7 @@
         {
           "date": "2025-01-01",
           "timestamp": 1735707600000,
-          "close": 684.726
+          "close": 684.7261
         },
         {
           "date": "2025-02-01",
@@ -6070,7 +6070,7 @@
         {
           "date": "2025-03-01",
           "timestamp": 1740805200000,
-          "close": 573.1446
+          "close": 573.1447
         },
         {
           "date": "2025-04-01",
@@ -6085,7 +6085,7 @@
         {
           "date": "2025-06-01",
           "timestamp": 1748750400000,
-          "close": 734.5372
+          "close": 734.5371
         },
         {
           "date": "2025-07-01",
@@ -6095,7 +6095,7 @@
         {
           "date": "2025-08-01",
           "timestamp": 1754020800000,
-          "close": 735.1443
+          "close": 735.1442
         },
         {
           "date": "2025-09-01",
@@ -6110,22 +6110,22 @@
         {
           "date": "2025-11-01",
           "timestamp": 1761969600000,
-          "close": 645.2664
+          "close": 645.2662
         },
         {
           "date": "2025-12-01",
           "timestamp": 1764565200000,
-          "close": 657.8921
+          "close": 657.8922
         },
         {
           "date": "2026-01-01",
           "timestamp": 1767243600000,
-          "close": 714.1143
+          "close": 714.1144
         },
         {
           "date": "2026-02-01",
           "timestamp": 1769922000000,
-          "close": 646.0217
+          "close": 646.0219
         },
         {
           "date": "2026-03-01",
@@ -6173,21 +6173,21 @@
           "close": 632.9861
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 722.07
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 705.19
         }
       ]
     },
     "amzn": {
       "ticker": "AMZN",
-      "currentPrice": 273.99,
-      "previousClose": 273.99,
+      "currentPrice": 271.84,
+      "previousClose": 271.84,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "USD",
       "exchangeName": "NasdaqGS",
-      "lastUpdated": "2026-12-29T21:00:01.000Z",
+      "lastUpdated": "2026-12-30T21:00:01.000Z",
       "history5Y": [
         {
           "date": "2022-01-01",
@@ -6485,21 +6485,21 @@
           "close": 258.74
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 273.99
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 271.84
         }
       ]
     },
     "tsla": {
       "ticker": "TSLA",
-      "currentPrice": 384.24,
-      "previousClose": 384.24,
+      "currentPrice": 387.54,
+      "previousClose": 387.54,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "USD",
       "exchangeName": "NasdaqGS",
-      "lastUpdated": "2026-12-29T21:00:00.000Z",
+      "lastUpdated": "2026-12-30T21:00:00.000Z",
       "history5Y": [
         {
           "date": "2022-01-01",
@@ -6797,21 +6797,21 @@
           "close": 413.73
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 384.24
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 387.54
         }
       ]
     },
     "avgo": {
       "ticker": "AVGO",
-      "currentPrice": 397.98,
-      "previousClose": 397.98,
+      "currentPrice": 393.69,
+      "previousClose": 393.69,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "USD",
       "exchangeName": "NasdaqGS",
-      "lastUpdated": "2026-12-29T21:00:01.000Z",
+      "lastUpdated": "2026-12-30T21:00:01.000Z",
       "history5Y": [
         {
           "date": "2022-01-01",
@@ -6851,7 +6851,7 @@
         {
           "date": "2022-08-01",
           "timestamp": 1659326400000,
-          "close": 46.589
+          "close": 46.5889
         },
         {
           "date": "2022-09-01",
@@ -6876,7 +6876,7 @@
         {
           "date": "2023-01-01",
           "timestamp": 1672549200000,
-          "close": 55.5246
+          "close": 55.5245
         },
         {
           "date": "2023-02-01",
@@ -6906,7 +6906,7 @@
         {
           "date": "2023-07-01",
           "timestamp": 1688184000000,
-          "close": 86.3643
+          "close": 86.3644
         },
         {
           "date": "2023-08-01",
@@ -6916,7 +6916,7 @@
         {
           "date": "2023-09-01",
           "timestamp": 1693540800000,
-          "close": 80.2572
+          "close": 80.2573
         },
         {
           "date": "2023-10-01",
@@ -6941,7 +6941,7 @@
         {
           "date": "2024-02-01",
           "timestamp": 1706763600000,
-          "close": 126.2415
+          "close": 126.2416
         },
         {
           "date": "2024-03-01",
@@ -6986,7 +6986,7 @@
         {
           "date": "2024-11-01",
           "timestamp": 1730433600000,
-          "close": 159.0279
+          "close": 159.0278
         },
         {
           "date": "2024-12-01",
@@ -7056,7 +7056,7 @@
         {
           "date": "2026-01-01",
           "timestamp": 1767243600000,
-          "close": 328.8775
+          "close": 328.8774
         },
         {
           "date": "2026-02-01",
@@ -7109,21 +7109,21 @@
           "close": 323.7029
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 397.98
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 393.69
         }
       ]
     },
     "brkb": {
       "ticker": "BRK-B",
-      "currentPrice": 590.88,
-      "previousClose": 590.88,
+      "currentPrice": 591.36,
+      "previousClose": 591.36,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "USD",
       "exchangeName": "NYSE",
-      "lastUpdated": "2026-12-29T21:03:48.000Z",
+      "lastUpdated": "2026-12-30T21:00:35.000Z",
       "history5Y": [
         {
           "date": "2022-01-01",
@@ -7421,21 +7421,21 @@
           "close": 574.12
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 590.88
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 591.36
         }
       ]
     },
     "lly": {
       "ticker": "LLY",
-      "currentPrice": 1350.39,
-      "previousClose": 1350.39,
+      "currentPrice": 1339.25,
+      "previousClose": 1339.25,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "USD",
       "exchangeName": "NYSE",
-      "lastUpdated": "2026-12-29T21:01:26.000Z",
+      "lastUpdated": "2026-12-30T21:02:27.000Z",
       "history5Y": [
         {
           "date": "2022-01-01",
@@ -7450,7 +7450,7 @@
         {
           "date": "2022-03-01",
           "timestamp": 1646110800000,
-          "close": 275.3633
+          "close": 275.3634
         },
         {
           "date": "2022-04-01",
@@ -7485,7 +7485,7 @@
         {
           "date": "2022-10-01",
           "timestamp": 1664596800000,
-          "close": 350.4868
+          "close": 350.4867
         },
         {
           "date": "2022-11-01",
@@ -7510,17 +7510,17 @@
         {
           "date": "2023-03-01",
           "timestamp": 1677646800000,
-          "close": 334.4208
+          "close": 334.4209
         },
         {
           "date": "2023-04-01",
           "timestamp": 1680321600000,
-          "close": 385.4867
+          "close": 385.4866
         },
         {
           "date": "2023-05-01",
           "timestamp": 1682913600000,
-          "close": 419.2939
+          "close": 419.294
         },
         {
           "date": "2023-06-01",
@@ -7530,7 +7530,7 @@
         {
           "date": "2023-07-01",
           "timestamp": 1688184000000,
-          "close": 443.79
+          "close": 443.7901
         },
         {
           "date": "2023-08-01",
@@ -7540,7 +7540,7 @@
         {
           "date": "2023-09-01",
           "timestamp": 1693540800000,
-          "close": 525.5395
+          "close": 525.5394
         },
         {
           "date": "2023-10-01",
@@ -7555,17 +7555,17 @@
         {
           "date": "2023-12-01",
           "timestamp": 1701406800000,
-          "close": 571.3952
+          "close": 571.3951
         },
         {
           "date": "2024-01-01",
           "timestamp": 1704085200000,
-          "close": 632.8457
+          "close": 632.8458
         },
         {
           "date": "2024-02-01",
           "timestamp": 1706763600000,
-          "close": 740.074
+          "close": 740.0739
         },
         {
           "date": "2024-03-01",
@@ -7580,7 +7580,7 @@
         {
           "date": "2024-05-01",
           "timestamp": 1714536000000,
-          "close": 806.9037
+          "close": 806.9036
         },
         {
           "date": "2024-06-01",
@@ -7590,7 +7590,7 @@
         {
           "date": "2024-07-01",
           "timestamp": 1719806400000,
-          "close": 791.0969
+          "close": 791.0968
         },
         {
           "date": "2024-08-01",
@@ -7615,7 +7615,7 @@
         {
           "date": "2024-12-01",
           "timestamp": 1733029200000,
-          "close": 761.6758
+          "close": 761.6757
         },
         {
           "date": "2025-01-01",
@@ -7625,7 +7625,7 @@
         {
           "date": "2025-02-01",
           "timestamp": 1738386000000,
-          "close": 909.8835
+          "close": 909.8836
         },
         {
           "date": "2025-03-01",
@@ -7635,7 +7635,7 @@
         {
           "date": "2025-04-01",
           "timestamp": 1743480000000,
-          "close": 888.4567
+          "close": 888.4566
         },
         {
           "date": "2025-05-01",
@@ -7650,7 +7650,7 @@
         {
           "date": "2025-07-01",
           "timestamp": 1751342400000,
-          "close": 732.9305
+          "close": 732.9304
         },
         {
           "date": "2025-08-01",
@@ -7680,7 +7680,7 @@
         {
           "date": "2026-01-01",
           "timestamp": 1767243600000,
-          "close": 1030.9122
+          "close": 1030.9124
         },
         {
           "date": "2026-02-01",
@@ -7733,21 +7733,21 @@
           "close": 1394.3199
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 1350.39
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 1339.25
         }
       ]
     },
     "jpm": {
       "ticker": "JPM",
-      "currentPrice": 311.19,
-      "previousClose": 311.19,
+      "currentPrice": 308.22,
+      "previousClose": 308.22,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "USD",
       "exchangeName": "NYSE",
-      "lastUpdated": "2026-12-29T21:00:02.000Z",
+      "lastUpdated": "2026-12-30T21:00:02.000Z",
       "history5Y": [
         {
           "date": "2022-01-01",
@@ -7812,7 +7812,7 @@
         {
           "date": "2023-01-01",
           "timestamp": 1672549200000,
-          "close": 128.4732
+          "close": 128.4731
         },
         {
           "date": "2023-02-01",
@@ -7837,7 +7837,7 @@
         {
           "date": "2023-06-01",
           "timestamp": 1685592000000,
-          "close": 134.5512
+          "close": 134.5511
         },
         {
           "date": "2023-07-01",
@@ -7852,7 +7852,7 @@
         {
           "date": "2023-09-01",
           "timestamp": 1693540800000,
-          "close": 135.0839
+          "close": 135.084
         },
         {
           "date": "2023-10-01",
@@ -7867,7 +7867,7 @@
         {
           "date": "2023-12-01",
           "timestamp": 1701406800000,
-          "close": 159.6148
+          "close": 159.6147
         },
         {
           "date": "2024-01-01",
@@ -7917,7 +7917,7 @@
         {
           "date": "2024-10-01",
           "timestamp": 1727755200000,
-          "close": 213.2131
+          "close": 213.2132
         },
         {
           "date": "2024-11-01",
@@ -7932,7 +7932,7 @@
         {
           "date": "2025-01-01",
           "timestamp": 1735707600000,
-          "close": 258.1391
+          "close": 258.139
         },
         {
           "date": "2025-02-01",
@@ -7957,7 +7957,7 @@
         {
           "date": "2025-06-01",
           "timestamp": 1748750400000,
-          "close": 281.6987
+          "close": 281.6986
         },
         {
           "date": "2025-07-01",
@@ -8045,21 +8045,21 @@
           "close": 322.31
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 311.19
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 308.22
         }
       ]
     },
     "cost": {
       "ticker": "COST",
-      "currentPrice": 1056.83,
-      "previousClose": 1056.83,
+      "currentPrice": 1053.83,
+      "previousClose": 1053.83,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "USD",
       "exchangeName": "NasdaqGS",
-      "lastUpdated": "2026-12-29T21:00:01.000Z",
+      "lastUpdated": "2026-12-30T21:00:01.000Z",
       "history5Y": [
         {
           "date": "2022-01-01",
@@ -8069,17 +8069,17 @@
         {
           "date": "2022-02-01",
           "timestamp": 1643691600000,
-          "close": 479.4255
+          "close": 479.4256
         },
         {
           "date": "2022-03-01",
           "timestamp": 1646110800000,
-          "close": 531.6844
+          "close": 531.6843
         },
         {
           "date": "2022-04-01",
           "timestamp": 1648785600000,
-          "close": 491.7378
+          "close": 491.7379
         },
         {
           "date": "2022-05-01",
@@ -8094,7 +8094,7 @@
         {
           "date": "2022-07-01",
           "timestamp": 1656648000000,
-          "close": 501.4615
+          "close": 501.4614
         },
         {
           "date": "2022-08-01",
@@ -8104,7 +8104,7 @@
         {
           "date": "2022-09-01",
           "timestamp": 1662004800000,
-          "close": 437.5119
+          "close": 437.512
         },
         {
           "date": "2022-10-01",
@@ -8114,12 +8114,12 @@
         {
           "date": "2022-11-01",
           "timestamp": 1667275200000,
-          "close": 500.4642
+          "close": 500.4641
         },
         {
           "date": "2022-12-01",
           "timestamp": 1669870800000,
-          "close": 423.6661
+          "close": 423.666
         },
         {
           "date": "2023-01-01",
@@ -8149,12 +8149,12 @@
         {
           "date": "2023-06-01",
           "timestamp": 1685592000000,
-          "close": 501.5705
+          "close": 501.5706
         },
         {
           "date": "2023-07-01",
           "timestamp": 1688184000000,
-          "close": 522.3365
+          "close": 522.3366
         },
         {
           "date": "2023-08-01",
@@ -8169,7 +8169,7 @@
         {
           "date": "2023-10-01",
           "timestamp": 1696132800000,
-          "close": 515.6417
+          "close": 515.6418
         },
         {
           "date": "2023-11-01",
@@ -8179,7 +8179,7 @@
         {
           "date": "2023-12-01",
           "timestamp": 1701406800000,
-          "close": 631.2788
+          "close": 631.2787
         },
         {
           "date": "2024-01-01",
@@ -8199,7 +8199,7 @@
         {
           "date": "2024-04-01",
           "timestamp": 1711944000000,
-          "close": 693.4855
+          "close": 693.4854
         },
         {
           "date": "2024-05-01",
@@ -8214,7 +8214,7 @@
         {
           "date": "2024-07-01",
           "timestamp": 1719806400000,
-          "close": 789.6757
+          "close": 789.6758
         },
         {
           "date": "2024-08-01",
@@ -8224,7 +8224,7 @@
         {
           "date": "2024-09-01",
           "timestamp": 1725163200000,
-          "close": 851.6586
+          "close": 851.6585
         },
         {
           "date": "2024-10-01",
@@ -8234,12 +8234,12 @@
         {
           "date": "2024-11-01",
           "timestamp": 1730433600000,
-          "close": 934.9024
+          "close": 934.9025
         },
         {
           "date": "2024-12-01",
           "timestamp": 1733029200000,
-          "close": 881.4083
+          "close": 881.4082
         },
         {
           "date": "2025-01-01",
@@ -8269,7 +8269,7 @@
         {
           "date": "2025-06-01",
           "timestamp": 1748750400000,
-          "close": 954.5695
+          "close": 954.5696
         },
         {
           "date": "2025-07-01",
@@ -8284,7 +8284,7 @@
         {
           "date": "2025-09-01",
           "timestamp": 1756699200000,
-          "close": 893.7939
+          "close": 893.7938
         },
         {
           "date": "2025-10-01",
@@ -8294,12 +8294,12 @@
         {
           "date": "2025-11-01",
           "timestamp": 1761969600000,
-          "close": 883.416
+          "close": 883.4161
         },
         {
           "date": "2025-12-01",
           "timestamp": 1764565200000,
-          "close": 833.8588
+          "close": 833.8587
         },
         {
           "date": "2026-01-01",
@@ -8309,7 +8309,7 @@
         {
           "date": "2026-02-01",
           "timestamp": 1769922000000,
-          "close": 978.741
+          "close": 978.7411
         },
         {
           "date": "2026-03-01",
@@ -8319,7 +8319,7 @@
         {
           "date": "2026-04-01",
           "timestamp": 1775016000000,
-          "close": 982.3625
+          "close": 982.3624
         },
         {
           "date": "2026-05-01",
@@ -8357,41 +8357,41 @@
           "close": 1079.73
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 1056.83
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 1053.83
         }
       ]
     },
     "asml": {
       "ticker": "ASML.AS",
-      "currentPrice": 1297.2,
-      "previousClose": 1297.2,
+      "currentPrice": 1294.6,
+      "previousClose": 1294.6,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "EUR",
       "exchangeName": "Amsterdam",
-      "lastUpdated": "2026-12-29T16:39:50.000Z",
+      "lastUpdated": "2026-12-30T16:39:43.000Z",
       "history5Y": [
         {
           "date": "2021-12-31",
           "timestamp": 1640991600000,
-          "close": 567.4819
+          "close": 567.4821
         },
         {
           "date": "2022-01-31",
           "timestamp": 1643670000000,
-          "close": 571.9705
+          "close": 571.9706
         },
         {
           "date": "2022-02-28",
           "timestamp": 1646089200000,
-          "close": 582.5715
+          "close": 582.5714
         },
         {
           "date": "2022-03-31",
           "timestamp": 1648764000000,
-          "close": 523.3591
+          "close": 523.3593
         },
         {
           "date": "2022-04-30",
@@ -8401,17 +8401,17 @@
         {
           "date": "2022-05-31",
           "timestamp": 1654034400000,
-          "close": 438.38
+          "close": 438.3801
         },
         {
           "date": "2022-06-30",
           "timestamp": 1656626400000,
-          "close": 534.115
+          "close": 534.1149
         },
         {
           "date": "2022-07-31",
           "timestamp": 1659304800000,
-          "close": 467.1981
+          "close": 467.198
         },
         {
           "date": "2022-08-31",
@@ -8431,7 +8431,7 @@
         {
           "date": "2022-11-30",
           "timestamp": 1669849200000,
-          "close": 487.0709
+          "close": 487.071
         },
         {
           "date": "2022-12-31",
@@ -8441,12 +8441,12 @@
         {
           "date": "2023-01-31",
           "timestamp": 1675206000000,
-          "close": 565.8201
+          "close": 565.82
         },
         {
           "date": "2023-02-28",
           "timestamp": 1677625200000,
-          "close": 605.7374
+          "close": 605.7375
         },
         {
           "date": "2023-03-31",
@@ -8456,22 +8456,22 @@
         {
           "date": "2023-04-30",
           "timestamp": 1682892000000,
-          "close": 652.5507
+          "close": 652.5508
         },
         {
           "date": "2023-05-31",
           "timestamp": 1685570400000,
-          "close": 644.2907
+          "close": 644.2906
         },
         {
           "date": "2023-06-30",
           "timestamp": 1688162400000,
-          "close": 633.7954
+          "close": 633.7953
         },
         {
           "date": "2023-07-31",
           "timestamp": 1690840800000,
-          "close": 592.0618
+          "close": 592.062
         },
         {
           "date": "2023-08-31",
@@ -8486,17 +8486,17 @@
         {
           "date": "2023-10-31",
           "timestamp": 1698793200000,
-          "close": 608.3287
+          "close": 608.3289
         },
         {
           "date": "2023-11-30",
           "timestamp": 1701385200000,
-          "close": 665.6464
+          "close": 665.6465
         },
         {
           "date": "2023-12-31",
           "timestamp": 1704063600000,
-          "close": 779.403
+          "close": 779.4031
         },
         {
           "date": "2024-01-31",
@@ -8511,7 +8511,7 @@
         {
           "date": "2024-03-31",
           "timestamp": 1711922400000,
-          "close": 816.2465
+          "close": 816.2464
         },
         {
           "date": "2024-04-30",
@@ -8521,17 +8521,17 @@
         {
           "date": "2024-05-31",
           "timestamp": 1717192800000,
-          "close": 945.148
+          "close": 945.1481
         },
         {
           "date": "2024-06-30",
           "timestamp": 1719784800000,
-          "close": 835.2419
+          "close": 835.242
         },
         {
           "date": "2024-07-31",
           "timestamp": 1722463200000,
-          "close": 797.4327
+          "close": 797.4326
         },
         {
           "date": "2024-08-31",
@@ -8546,7 +8546,7 @@
         {
           "date": "2024-10-31",
           "timestamp": 1730415600000,
-          "close": 648.091
+          "close": 648.0911
         },
         {
           "date": "2024-11-30",
@@ -8581,12 +8581,12 @@
         {
           "date": "2025-05-31",
           "timestamp": 1748728800000,
-          "close": 670.5209
+          "close": 670.5208
         },
         {
           "date": "2025-06-30",
           "timestamp": 1751320800000,
-          "close": 608.3037
+          "close": 608.3038
         },
         {
           "date": "2025-07-31",
@@ -8621,7 +8621,7 @@
         {
           "date": "2026-01-31",
           "timestamp": 1769900400000,
-          "close": 1227.5563
+          "close": 1227.5564
         },
         {
           "date": "2026-02-28",
@@ -8671,24 +8671,24 @@
         {
           "date": "2026-11-30",
           "timestamp": 1796079600000,
-          "close": 1271.8
+          "close": 1297.2
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 1297.2
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 1294.6
         }
       ]
     },
     "novo": {
       "ticker": "NOVO-B.CO",
-      "currentPrice": 282.05,
-      "previousClose": 282.05,
+      "currentPrice": 283.2,
+      "previousClose": 283.2,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "DKK",
       "exchangeName": "Copenhagen",
-      "lastUpdated": "2026-12-29T15:59:39.000Z",
+      "lastUpdated": "2026-12-30T15:59:42.000Z",
       "history5Y": [
         {
           "date": "2021-12-31",
@@ -8703,7 +8703,7 @@
         {
           "date": "2022-02-28",
           "timestamp": 1646089200000,
-          "close": 337.5279
+          "close": 337.5278
         },
         {
           "date": "2022-03-31",
@@ -8718,12 +8718,12 @@
         {
           "date": "2022-05-31",
           "timestamp": 1654034400000,
-          "close": 354.7895
+          "close": 354.7896
         },
         {
           "date": "2022-06-30",
           "timestamp": 1656626400000,
-          "close": 384.8962
+          "close": 384.8961
         },
         {
           "date": "2022-07-31",
@@ -8743,12 +8743,12 @@
         {
           "date": "2022-10-31",
           "timestamp": 1667257200000,
-          "close": 400.569
+          "close": 400.5691
         },
         {
           "date": "2022-11-30",
           "timestamp": 1669849200000,
-          "close": 425.0382
+          "close": 425.0383
         },
         {
           "date": "2022-12-31",
@@ -8758,7 +8758,7 @@
         {
           "date": "2023-01-31",
           "timestamp": 1675206000000,
-          "close": 451.4106
+          "close": 451.4105
         },
         {
           "date": "2023-02-28",
@@ -8778,7 +8778,7 @@
         {
           "date": "2023-05-31",
           "timestamp": 1685570400000,
-          "close": 502.1285
+          "close": 502.1286
         },
         {
           "date": "2023-06-30",
@@ -8788,7 +8788,7 @@
         {
           "date": "2023-07-31",
           "timestamp": 1690840800000,
-          "close": 584.6252
+          "close": 584.6251
         },
         {
           "date": "2023-08-31",
@@ -8798,12 +8798,12 @@
         {
           "date": "2023-09-30",
           "timestamp": 1696111200000,
-          "close": 621.3362
+          "close": 621.3363
         },
         {
           "date": "2023-10-31",
           "timestamp": 1698793200000,
-          "close": 638.3151
+          "close": 638.3152
         },
         {
           "date": "2023-11-30",
@@ -8813,12 +8813,12 @@
         {
           "date": "2023-12-31",
           "timestamp": 1704063600000,
-          "close": 711.095
+          "close": 711.0952
         },
         {
           "date": "2024-01-31",
           "timestamp": 1706742000000,
-          "close": 752.3034
+          "close": 752.3033
         },
         {
           "date": "2024-02-29",
@@ -8833,7 +8833,7 @@
         {
           "date": "2024-04-30",
           "timestamp": 1714514400000,
-          "close": 857.1935
+          "close": 857.1936
         },
         {
           "date": "2024-05-31",
@@ -8843,17 +8843,17 @@
         {
           "date": "2024-06-30",
           "timestamp": 1719784800000,
-          "close": 843.0504
+          "close": 843.0502
         },
         {
           "date": "2024-07-31",
           "timestamp": 1722463200000,
-          "close": 870.5253
+          "close": 870.5252
         },
         {
           "date": "2024-08-31",
           "timestamp": 1725141600000,
-          "close": 730.124
+          "close": 730.1239
         },
         {
           "date": "2024-09-30",
@@ -8938,7 +8938,7 @@
         {
           "date": "2026-01-31",
           "timestamp": 1769900400000,
-          "close": 227.0768
+          "close": 227.0769
         },
         {
           "date": "2026-02-28",
@@ -8988,29 +8988,29 @@
         {
           "date": "2026-11-30",
           "timestamp": 1796079600000,
-          "close": 273.95
+          "close": 282.05
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 282.05
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 283.2
         }
       ]
     },
     "sap": {
       "ticker": "SAP.DE",
-      "currentPrice": 193.16,
-      "previousClose": 193.16,
+      "currentPrice": 195.5,
+      "previousClose": 195.5,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "EUR",
       "exchangeName": "XETRA",
-      "lastUpdated": "2026-12-29T16:36:22.000Z",
+      "lastUpdated": "2026-12-30T13:08:19.000Z",
       "history5Y": [
         {
           "date": "2021-12-31",
           "timestamp": 1640991600000,
-          "close": 101.6632
+          "close": 101.6633
         },
         {
           "date": "2022-01-31",
@@ -9060,7 +9060,7 @@
         {
           "date": "2022-10-31",
           "timestamp": 1667257200000,
-          "close": 98.8399
+          "close": 98.8398
         },
         {
           "date": "2022-11-30",
@@ -9130,7 +9130,7 @@
         {
           "date": "2023-12-31",
           "timestamp": 1704063600000,
-          "close": 154.7425
+          "close": 154.7424
         },
         {
           "date": "2024-01-31",
@@ -9305,29 +9305,29 @@
         {
           "date": "2026-11-30",
           "timestamp": 1796079600000,
-          "close": 189.72
+          "close": 193.16
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 193.16
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 195.5
         }
       ]
     },
     "lvmh": {
       "ticker": "MC.PA",
-      "currentPrice": 372.3,
-      "previousClose": 372.3,
+      "currentPrice": 370.75,
+      "previousClose": 370.75,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "EUR",
       "exchangeName": "Paris",
-      "lastUpdated": "2026-12-29T16:35:13.000Z",
+      "lastUpdated": "2026-12-30T16:36:54.000Z",
       "history5Y": [
         {
           "date": "2021-12-31",
           "timestamp": 1640991600000,
-          "close": 649.5469
+          "close": 649.5468
         },
         {
           "date": "2022-01-31",
@@ -9337,12 +9337,12 @@
         {
           "date": "2022-02-28",
           "timestamp": 1646089200000,
-          "close": 583.7473
+          "close": 583.7472
         },
         {
           "date": "2022-03-31",
           "timestamp": 1648764000000,
-          "close": 563.2751
+          "close": 563.275
         },
         {
           "date": "2022-04-30",
@@ -9352,7 +9352,7 @@
         {
           "date": "2022-05-31",
           "timestamp": 1654034400000,
-          "close": 528.9057
+          "close": 528.9058
         },
         {
           "date": "2022-06-30",
@@ -9367,12 +9367,12 @@
         {
           "date": "2022-08-31",
           "timestamp": 1661983200000,
-          "close": 555.0009
+          "close": 555.001
         },
         {
           "date": "2022-09-30",
           "timestamp": 1664575200000,
-          "close": 581.0052
+          "close": 581.0053
         },
         {
           "date": "2022-10-31",
@@ -9387,7 +9387,7 @@
         {
           "date": "2022-12-31",
           "timestamp": 1672527600000,
-          "close": 732.3597
+          "close": 732.3596
         },
         {
           "date": "2023-01-31",
@@ -9407,7 +9407,7 @@
         {
           "date": "2023-04-30",
           "timestamp": 1682892000000,
-          "close": 750.9118
+          "close": 750.9119
         },
         {
           "date": "2023-05-31",
@@ -9422,7 +9422,7 @@
         {
           "date": "2023-07-31",
           "timestamp": 1690840800000,
-          "close": 721.6651
+          "close": 721.6652
         },
         {
           "date": "2023-08-31",
@@ -9432,7 +9432,7 @@
         {
           "date": "2023-09-30",
           "timestamp": 1696111200000,
-          "close": 622.3001
+          "close": 622.3
         },
         {
           "date": "2023-10-31",
@@ -9447,7 +9447,7 @@
         {
           "date": "2023-12-31",
           "timestamp": 1704063600000,
-          "close": 719.3894
+          "close": 719.3895
         },
         {
           "date": "2024-01-31",
@@ -9487,7 +9487,7 @@
         {
           "date": "2024-08-31",
           "timestamp": 1725141600000,
-          "close": 646.3367
+          "close": 646.3366
         },
         {
           "date": "2024-09-30",
@@ -9497,12 +9497,12 @@
         {
           "date": "2024-10-31",
           "timestamp": 1730415600000,
-          "close": 556.2157
+          "close": 556.2156
         },
         {
           "date": "2024-11-30",
           "timestamp": 1733007600000,
-          "close": 602.1721
+          "close": 602.1722
         },
         {
           "date": "2024-12-31",
@@ -9517,7 +9517,7 @@
         {
           "date": "2025-02-28",
           "timestamp": 1740783600000,
-          "close": 541.7181
+          "close": 541.718
         },
         {
           "date": "2025-03-31",
@@ -9542,7 +9542,7 @@
         {
           "date": "2025-07-31",
           "timestamp": 1753999200000,
-          "close": 484.9328
+          "close": 484.9329
         },
         {
           "date": "2025-08-31",
@@ -9622,24 +9622,24 @@
         {
           "date": "2026-11-30",
           "timestamp": 1796079600000,
-          "close": 373.2
+          "close": 372.3
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 372.3
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 370.75
         }
       ]
     },
     "siemens": {
       "ticker": "SIE.DE",
-      "currentPrice": 264.55,
-      "previousClose": 264.55,
+      "currentPrice": 266.65,
+      "previousClose": 266.65,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "EUR",
       "exchangeName": "XETRA",
-      "lastUpdated": "2026-12-29T16:35:10.000Z",
+      "lastUpdated": "2026-12-30T13:08:37.000Z",
       "history5Y": [
         {
           "date": "2021-12-31",
@@ -9939,24 +9939,24 @@
         {
           "date": "2026-11-30",
           "timestamp": 1796079600000,
-          "close": 263.55
+          "close": 264.55
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 264.55
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 266.65
         }
       ]
     },
     "shell": {
       "ticker": "SHEL.L",
-      "currentPrice": 38.88,
-      "previousClose": 38.88,
+      "currentPrice": 38.87,
+      "previousClose": 38.87,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "GBP",
       "exchangeName": "LSE",
-      "lastUpdated": "2026-12-29T16:35:15.000Z",
+      "lastUpdated": "2026-12-30T17:41:41.000Z",
       "history5Y": [
         {
           "date": "2022-01-01",
@@ -10131,7 +10131,7 @@
         {
           "date": "2025-02-01",
           "timestamp": 1738368000000,
-          "close": 26.3429
+          "close": 26.3428
         },
         {
           "date": "2025-03-31",
@@ -10229,21 +10229,21 @@
           "close": 36.915
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 38.875
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 38.865
         }
       ]
     },
     "nestle": {
       "ticker": "NESN.SW",
-      "currentPrice": 86.64,
-      "previousClose": 86.64,
+      "currentPrice": 86.96,
+      "previousClose": 86.96,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "CHF",
       "exchangeName": "Swiss",
-      "lastUpdated": "2026-12-29T16:30:17.000Z",
+      "lastUpdated": "2026-12-30T16:30:29.000Z",
       "history5Y": [
         {
           "date": "2021-12-31",
@@ -10543,24 +10543,24 @@
         {
           "date": "2026-11-30",
           "timestamp": 1796079600000,
-          "close": 86.81
+          "close": 86.64
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 86.64
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 86.96
         }
       ]
     },
     "edp": {
       "ticker": "EDP.LS",
-      "currentPrice": 5.03,
-      "previousClose": 5.03,
+      "currentPrice": 5.04,
+      "previousClose": 5.04,
       "dayChangeEur": 0,
       "dayChangePct": 0,
       "currency": "EUR",
       "exchangeName": "Lisbon",
-      "lastUpdated": "2026-12-29T16:38:16.000Z",
+      "lastUpdated": "2026-12-30T16:35:27.000Z",
       "history5Y": [
         {
           "date": "2022-01-01",
@@ -10833,9 +10833,9 @@
           "close": 5.048
         },
         {
-          "date": "2026-12-29",
-          "timestamp": 1798502400000,
-          "close": 5.03
+          "date": "2026-12-30",
+          "timestamp": 1798588800000,
+          "close": 5.044
         }
       ]
     }
